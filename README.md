@@ -1,3 +1,3 @@
 <div align="center">
-  <h1>Built Salman khan </h2>
+  <h1>Built by Salman khan </h2>
 </div>
